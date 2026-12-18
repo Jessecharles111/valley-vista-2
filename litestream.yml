@@ -2,9 +2,10 @@ dbs:
   - path: /app/pb_data/data.db
     replicas:
       - type: s3
+        name: secondary
         endpoint: https://s3.us-west-4.idrivee2.com
-        bucket: vally-vista
-        path: pocketbase-data
+        bucket: vally-vista-secondary
+        path: pocketbase-data-secondary
         access-key-id: H0R0RKxcI4ZdXXeNLLT4
         secret-access-key: zCQDSdzIzYPJdRBLFxWuevajngnjs0qU0b0TAAby
         region: us-west-4
