@@ -28,6 +28,7 @@ WORKDIR /app
 COPY --from=builder /app/pocketbase .
 COPY --from=litestream /usr/local/bin/litestream /usr/local/bin/litestream
 COPY litestream.yml .
+COPY litestream-restore.yml .
 COPY start.sh .
 
 RUN chmod +x start.sh
