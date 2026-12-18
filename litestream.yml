@@ -6,7 +6,7 @@ dbs:
         endpoint: https://s3.us-west-4.idrivee2.com
         bucket: vally-vista-secondary
         path: pocketbase-data-secondary
-        access-key-id: H0R0RKxcI4ZdXXeNLLT4
-        secret-access-key: zCQDSdzIzYPJdRBLFxWuevajngnjs0qU0b0TAAby
+        access-key-id: c10UEXyAyMhy5eGLUCpM
+        secret-access-key: ZPTk9rJU5Us4f0bLwV3VGzhnpb1c7iEwtMj9f04w
         region: us-west-4
         force-path-style: true
